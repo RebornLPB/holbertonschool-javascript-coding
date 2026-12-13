@@ -21,7 +21,7 @@ const student2: Student = {
 
 const studentsList: Student[] = [student1, student2];
 
-const table: HTMLTableElement = document.createElement('table'):
+const table: HTMLTableElement = document.createElement('table');
 const tbody: HTMLTableSectionElement = document.createElement('tbody');
 
 studentsList.forEach((student: Student): void => {
