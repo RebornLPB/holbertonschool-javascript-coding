@@ -2,7 +2,7 @@
 
 namespace Subjects {
     export class Subject {
-        teacher: Teacher;
+        teacher!: Teacher;
 
         set setTeacher(teacher: Teacher) {
             this.teacher = teacher;
