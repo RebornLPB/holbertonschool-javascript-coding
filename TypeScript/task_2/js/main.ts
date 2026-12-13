@@ -49,11 +49,11 @@ console.log(createEmployee(200));
 console.log(createEmployee(1000));
 console.log(createEmployee('$500'));
 
-export function isDirector(employee: Director | Teacher): employee is Director {
-    return employee instanceof Director;
+export function isDirector(employee: DirectorInterface | TeacherInterface): employee is Director {
+    return (employee as Director).workDirectorTasks !== undefined;
 }
 
-export function executeWork(employee: Director | Teacher): string {
+export function executeWork(employee: DirectorInterface | TeacherInterface): string {
     if (isDirector(employee)) {
         return employee.workDirectorTasks();
     }
